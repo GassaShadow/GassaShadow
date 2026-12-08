@@ -1,91 +1,62 @@
-![header](https://capsule-render.vercel.app/api?type=venom&height=200&text=Hi,%20I%20am%20Gassa.&fontSize=70&color=0:ccc1e9,100:b678c4&stroke=b678c4)
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:1B1D2C,100:2A2E45&text=Gabriel%20Sales%20Dorea&fontColor=EDEEF7&fontSize=50&fontAlignY=38&desc=UI%20Technical%20Artist&descSize=20&descAlignY=60" width="100%" alt="Gabriel Sales Dorea, UI Technical Artist" />
 
-&#x1f1e7;&#x1f1f7;, São Paulo
+I build game interfaces and UI materials in **Unreal Engine 5** and **Unity**. Based in São Paulo, Brazil. Also known as **Gassa** in my game projects.
 
-🚀 **🎮 Game Developer | 🎨Technical Artist**
+I shipped and maintained [Madora](https://store.steampowered.com/app/3400300/Madora/) through its 2.0 release as UI Programmer and Technical Artist: every UI screen in UMG, custom UI materials and Niagara feedback inside widgets. Today I spend most of my time on shader-driven UI, procedural materials and the tools around them.
 
-I create gameplay systems, UI and VFX that connect code and visuals in real-time.
+**Open to work** as Technical Artist, UI Programmer or Gameplay Programmer.
 
-I’m deeply focused on Technical Art, Clean Architecture, and seamless UI/UX solutions that bridge the gap between code and visuals.
-
-I also explore the intersection of tech entrepreneurship and game development, creating content on modern stacks and interactive media.
-
----
-
-## 🌐 Where to find me
-
-<p align="left">
-  <a href="https://github.com/GassaShadow">
-    <img src="https://img.shields.io/badge/GitHub-GassaShadow-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.instagram.com/gassashadow/">
-    <img src="https://img.shields.io/badge/Instagram-@GASSASHADOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
+<p>
+  <a href="https://gassashadow.vercel.app"><img src="https://img.shields.io/badge/Portfolio-gassashadow.vercel.app-9BA2FF?style=for-the-badge&labelColor=2A2E45" alt="Portfolio" /></a>
+  <a href="https://gassashadow.vercel.app/Gabriel_Sales_Dorea_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-9E8576?style=for-the-badge&labelColor=2A2E45" alt="CV (PDF)" /></a>
+  <a href="mailto:salesdoreagabriel@gmail.com"><img src="https://img.shields.io/badge/Email-salesdoreagabriel%40gmail.com-A499BE?style=for-the-badge&labelColor=2A2E45" alt="Email" /></a>
+  <a href="https://www.instagram.com/gassashadow/"><img src="https://img.shields.io/badge/Instagram-%40gassashadow-7A542E?style=for-the-badge&labelColor=2A2E45&logo=instagram&logoColor=EDEEF7" alt="Instagram" /></a>
 </p>
 
 ---
 
-## 🧠 What I do
+### `01` Selected work
 
--   ✨ UI Materials & Responsivity
--   🎮 Gameplay systems (combat, abilities, interactions)
--   🎨 Shader-based UI & VFX
--   ⚡ Performance optimization for real-time systems
--   🧠 Game architecture & modular systems
+| | |
+| :-- | :-- |
+| <a href="https://gassashadow.vercel.app/projects/hadesII-study"><img src="https://gassashadow.vercel.app/lab/cover-hand.webp" width="220" alt="Skeletal hand UI material with a glowing outline" /></a> | **[Hades II, UI study](https://gassashadow.vercel.app/projects/hadesII-study)**<br>The Arcana screen rebuilt in Unreal Engine 5: an ID-map hand material that fills bone by bone, a procedural radial counter and an animated card frame, all driven by a few numbers from Blueprint.<br>[Case study](https://gassashadow.vercel.app/projects/hadesII-study) · [Repository](https://github.com/GassaShadow/HadesII-UI-Study) |
+| <a href="https://gassashadow.vercel.app/projects/midnight-club-speedometer"><img src="https://gassashadow.vercel.app/lab/cover-speedometer.webp" width="220" alt="Procedural speedometer material with a green dial and a red redline" /></a> | **[Speedometer Challenge](https://gassashadow.vercel.app/projects/midnight-club-speedometer)**<br>The Midnight Club 3 speedometer as a single UI material with no textures. Rim, ticks, redline and needle come from two values per pixel: distance and angle. |
+| <a href="https://store.steampowered.com/app/3400300/Madora/"><img src="https://gassashadow.vercel.app/shipped/madora.webp" width="220" alt="Madora key art with the game logo" /></a> | **[Madora](https://store.steampowered.com/app/3400300/Madora/)** · Studio Jabuticaba Games · Unreal Engine 5<br>Commercial game shipped through its 2.0 release. UI screens in UMG, custom UI materials, Niagara UI feedback, GAS-based stats, radar minimap, achievements and Steam Leaderboards.<br>[Steam page](https://store.steampowered.com/app/3400300/Madora/) |
 
----
+### `02` Lab
 
-## 🛠️ Tech Stack
+Short studies of materials, shaders and UI tools, documented step by step on the site.
 
-### Game Development
+- **[Animatable Retainer Box](https://gassashadow.vercel.app/lab/animatable-retainer-box)**: a UMG plugin that makes Retainer Box effects animatable from the widget's Animations tab. Coming to Fab.
+- **[Post-process outline](https://gassashadow.vercel.app/lab/post-process-outline)**: Roberts Cross edge detection on depth and normals, with thickness that scales with distance.
+- **[Circular desaturation](https://gassashadow.vercel.app/lab/ui-desaturate)**: a UI material built to understand the Desaturation node.
 
-![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-000000?style=for-the-badge&logo=unrealengine&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+### `03` Stack
 
-### Frontend
+**Engines and graphics**<br>
+<img src="https://img.shields.io/badge/Unreal%20Engine-2A2E45?style=flat-square&logo=unrealengine&logoColor=9BA2FF" alt="Unreal Engine" />
+<img src="https://img.shields.io/badge/Unity-2A2E45?style=flat-square&logo=unity&logoColor=9BA2FF" alt="Unity" />
+<img src="https://img.shields.io/badge/GameMaker-2A2E45?style=flat-square&logo=gamemaker&logoColor=9BA2FF" alt="GameMaker" />
+<img src="https://img.shields.io/badge/HLSL-2A2E45?style=flat-square" alt="HLSL" />
+<img src="https://img.shields.io/badge/UMG%20%C2%B7%20Niagara%20%C2%B7%20GAS-2A2E45?style=flat-square" alt="UMG, Niagara, GAS" />
+<img src="https://img.shields.io/badge/Blueprints-2A2E45?style=flat-square" alt="Blueprints" />
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-FFD43B?style=for-the-badge&logo=javascript&logoColor=000)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
+**Languages**<br>
+<img src="https://img.shields.io/badge/C%2B%2B-2A2E45?style=flat-square&logo=cplusplus&logoColor=9E8576" alt="C++" />
+<img src="https://img.shields.io/badge/C%23-2A2E45?style=flat-square&logo=dotnet&logoColor=9E8576" alt="C#" />
+<img src="https://img.shields.io/badge/TypeScript-2A2E45?style=flat-square&logo=typescript&logoColor=9E8576" alt="TypeScript" />
+<img src="https://img.shields.io/badge/GML-2A2E45?style=flat-square" alt="GML" />
 
-### Backend
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql)
-
-### DevOps & Tools
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma)
+**Web and tools**<br>
+<img src="https://img.shields.io/badge/React-2A2E45?style=flat-square&logo=react&logoColor=A499BE" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-2A2E45?style=flat-square&logo=nextdotjs&logoColor=A499BE" alt="Next.js" />
+<img src="https://img.shields.io/badge/Angular-2A2E45?style=flat-square&logo=angular&logoColor=A499BE" alt="Angular" />
+<img src="https://img.shields.io/badge/.NET-2A2E45?style=flat-square&logo=dotnet&logoColor=A499BE" alt=".NET" />
+<img src="https://img.shields.io/badge/Git-2A2E45?style=flat-square&logo=git&logoColor=A499BE" alt="Git" />
+<img src="https://img.shields.io/badge/Obsidian-2A2E45?style=flat-square&logo=obsidian&logoColor=A499BE" alt="Obsidian" />
 
 ---
 
-## 📊 GitHub Stats
+> *Design is not just about how it looks, but how it works. In games, code is the soul that brings the art to life.*
 
-<p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=darkshadow8758&show_icons=true&theme=radical&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=darkshadow8758&layout=compact&theme=radical" />
-</p>
-
----
-
-## 🚀 Philosophy
-
-> _"Design is not just about how it looks, but how it works..  
-> In games, code is the soul that brings the art to life."_
-
----
-
-⭐ If you like my work, consider starring a repository  
-🤝 Currently looking for opportunities in Game Development / Technical Art  
-🎯 Open to internships, freelance and collaborations
-
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:2A2E45,100:1B1D2C&section=footer" width="100%" alt="" />
