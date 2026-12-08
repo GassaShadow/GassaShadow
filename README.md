@@ -15,8 +15,8 @@ I also explore the intersection of tech entrepreneurship and game development, c
 ## 🌐 Where to find me
 
 <p align="left">
-  <a href="https://github.com/DarkShadow8758">
-    <img src="https://img.shields.io/badge/GitHub-DarkShadow8758-181717?style=for-the-badge&logo=github" />
+  <a href="https://github.com/GassaShadow">
+    <img src="https://img.shields.io/badge/GitHub-GassaShadow-181717?style=for-the-badge&logo=github" />
   </a>
   <a href="https://www.instagram.com/gassashadow/">
     <img src="https://img.shields.io/badge/Instagram-@GASSASHADOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
